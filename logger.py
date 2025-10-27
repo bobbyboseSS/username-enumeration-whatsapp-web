@@ -135,7 +135,7 @@ def worker(username):
                 out.write(username + "\n")
         print(f">>> username passed for ---> {username}")
     else:
-        print(f">>> FAILED {username}")
+        pass
     return ok
 
 def main():
@@ -188,7 +188,7 @@ def main():
         done = 0
         for fut in as_completed(futures):
             done += 1
-            # result read to propagate exceptions if any
+            # result read to propagate exceptions if anyfFAILED
             try:
                 fut.result()
             except Exception as e:
